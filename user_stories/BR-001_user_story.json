@@ -1,0 +1,44 @@
+{
+    "user_story": {
+        "requirement_id": "BR-001",
+        "title": "Password Reset Using OTP",
+        "user_story": "As a banking customer, I want to reset my password using OTP verification so that I can securely regain access to my banking application."
+    },
+    "acceptance_criteria": [
+        {
+            "id": "AC001",
+            "scenario": "Valid OTP",
+            "given": "Customer enters a valid OTP",
+            "when": "OTP verification is submitted",
+            "then": "Customer should be allowed to reset the password"
+        },
+        {
+            "id": "AC002",
+            "scenario": "Invalid OTP",
+            "given": "Customer enters an incorrect OTP",
+            "when": "OTP verification is submitted",
+            "then": "An appropriate error message should appear"
+        },
+        {
+            "id": "AC003",
+            "scenario": "Expired OTP",
+            "given": "The OTP has expired after 5 minutes",
+            "when": "Customer submits the OTP",
+            "then": "The system should reject the expired OTP"
+        },
+        {
+            "id": "AC004",
+            "scenario": "Maximum incorrect attempts",
+            "given": "Customer has entered 3 incorrect OTPs",
+            "when": "Another verification attempt is made",
+            "then": "Further attempts should be blocked"
+        },
+        {
+            "id": "AC005",
+            "scenario": "Successful password reset",
+            "given": "Customer enters a valid OTP",
+            "when": "Customer submits a valid new password",
+            "then": "The password should be updated successfully"
+        }
+    ]
+}
